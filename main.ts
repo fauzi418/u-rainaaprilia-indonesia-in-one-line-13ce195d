@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Stand barefoot on Kuta's warm sand at sunset, salt on your lips, then follow the smoke to a warung where the satay still sizzles — Indonesia doesn't ask you to visit, it feeds you, and you stay.";
+  "Come for Bali's sunset; stay because 17,000 islands keep outbidding it — volcano dawns, jungle rivers, orangutans at breakfast, and rendang worth crossing an ocean for.";
 
 if (ENTRY.length === 0 || ENTRY.length > 280 || ENTRY.includes("\n")) {
   throw new Error(`Entry must be a single line of 1-280 characters, got ${ENTRY.length}.`);

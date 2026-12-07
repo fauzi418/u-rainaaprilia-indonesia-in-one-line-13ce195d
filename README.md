@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/fauzi418/u-rainaaprilia-indonesia-in-one-line-13ce195d/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 [![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/fauzi418/u-rainaaprilia-indonesia-in-one-line-13ce195d/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-A single line promoting Indonesia to the world — one vivid moment barefoot on Kuta's warm sand at sunset, then a warung where the satay still sizzles.
+A single line promoting Indonesia to the world — come for Bali's sunset, stay because 17,000 islands keep outbidding it.
 
 ## Run it
 
